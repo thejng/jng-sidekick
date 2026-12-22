@@ -1,0 +1,28 @@
+{
+  "profile": {
+    "fullName": "Asha Rao",
+    "firstName": "Asha",
+    "lastName": "Rao",
+    "email": "asha@example.com",
+    "phone": "9999900000",
+    "city": "Delhi",
+    "country": "India",
+    "college": "Example College",
+    "degree": "B.Tech.",
+    "branch": "Computer Science",
+    "year": "2nd year",
+    "gradYear": "2029",
+    "github": "https://github.com/example",
+    "role": "Founder",
+    "roleDev": "Full-Stack Developer"
+  },
+  "answers": [
+    { "q": "Tell me about yourself", "a": "I started a small student project and lead its product work.", "mode": "founder" },
+    { "q": "Tell me about yourself", "a": "I build web apps with React and Node.js.", "mode": "developer" },
+    { "q": "What is your biggest achievement?", "a": "Replace this with your own answer." }
+  ],
+  "snippets": [
+    { "trigger": "email", "text": "asha@example.com" },
+    { "trigger": "bio", "text": "Asha Rao is a computer science student who likes building useful things." }
+  ]
+}

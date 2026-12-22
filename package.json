@@ -1,0 +1,26 @@
+{
+  "name": "jng-sidekick",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wxt",
+    "build": "wxt build",
+    "check": "wxt prepare && tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "chrono-node": "^2.10.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@wxt-dev/module-react": "^1.2.2",
+    "puppeteer-core": "^26.3.0",
+    "typescript": "5.9",
+    "vitest": "^5.1.2",
+    "wxt": "^0.21.5"
+  }
+}

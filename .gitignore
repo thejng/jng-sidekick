@@ -1,0 +1,6 @@
+node_modules
+dist
+tests/shots
+.wxt
+my-info*.json
+sidekick-backup*.json

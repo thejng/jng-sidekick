@@ -1,0 +1,46 @@
+:root {
+  color-scheme: light dark;
+  --bg: light-dark(#f4f6f1, #161b17); --card: light-dark(#fff, #1f2620); --ink: light-dark(#18211b, #e9eee8);
+  --soft: light-dark(#59665c, #9dab9f); --line: light-dark(#d9dfd5, #323b33); --green: light-dark(#14532d, #7fce9a);
+  --on-green: light-dark(#fff, #10271a); --sun: light-dark(#fdf0cc, #3b3215); --bad: light-dark(#a3271f, #ff9d94);
+}
+* { box-sizing: border-box }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 14px/1.5 "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif }
+body.popup { width: 270px } .popup main { padding: 12px }
+button, input, textarea, select { font: inherit; color: inherit }
+button { border: 1px solid var(--line); background: var(--card); border-radius: 8px; padding: 6px 12px; cursor: pointer }
+button:hover { border-color: var(--green) }
+button:disabled { opacity: .5; cursor: default }
+button.primary { background: var(--green); color: var(--on-green); border-color: var(--green); font-weight: 600 }
+button.link { border: 0; background: none; padding: 2px 4px; color: var(--green); text-decoration: underline; text-underline-offset: 2px }
+.wide { width: 100% }
+:focus-visible { outline: 2px solid var(--green); outline-offset: 1px }
+input:not([type=checkbox]), textarea, select { width: 100%; border: 1px solid var(--line); background: var(--card); border-radius: 8px; padding: 7px 10px }
+textarea { resize: vertical; min-height: 64px }
+input[type=checkbox] { accent-color: var(--green); width: 16px; height: 16px; flex: none }
+small { display: block; color: var(--soft); font-size: 12px; overflow-wrap: anywhere }
+h2 { font-size: 14px; margin: 20px 0 8px } h2:first-child { margin-top: 0 }
+p { margin: 0 0 10px }
+.switch { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 10px 2px; border-bottom: 1px solid var(--line); cursor: pointer }
+.switch:last-child { border: 0; padding-bottom: 0 }
+.top { position: sticky; top: 0; background: var(--bg); padding: 12px 14px 0; z-index: 2; border-bottom: 1px solid var(--line) }
+.brand { display: flex; align-items: center; gap: 8px; font-weight: 600; margin-bottom: 8px } .brand span { display: flex } .brand select { width: auto; margin-left: auto; padding: 4px 8px; font-weight: 400 }
+.ask { margin-bottom: 14px } .ask span { display: block; color: var(--ink); font-size: 13px; margin-bottom: 4px }
+.fill { position: sticky; bottom: 0; padding: 10px 0; background: var(--bg) }
+select.small { width: auto; padding: 2px 6px; font-size: 12px }
+.row .link { text-align: left; padding: 0 }
+.bar { display: flex; gap: 6px } .bar input { font-size: 15px; padding: 9px 12px }
+nav { display: flex; gap: 4px; margin-top: 8px }
+nav button { flex: 1; border: 0; background: none; border-radius: 0; padding: 8px 2px; color: var(--soft); border-bottom: 2px solid transparent; white-space: nowrap }
+nav button[aria-selected=true] { color: var(--ink); font-weight: 600; border-color: var(--green) }
+.body { padding: 14px }
+.answer { background: var(--sun); border-radius: 8px; padding: 10px 12px; margin-top: 8px } .answer b { font-size: 20px; overflow-wrap: anywhere }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px }
+.out { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 12px; white-space: pre-wrap; overflow-wrap: anywhere; margin-bottom: 10px }
+.row { display: flex; gap: 10px; align-items: flex-start; padding: 10px 0; border-bottom: 1px solid var(--line) }
+.row > div { flex: 1; min-width: 0; overflow-wrap: anywhere } .row input[type=checkbox] { margin-top: 3px }
+.acts { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 6px }
+.field { display: block; margin-bottom: 8px } .field span { font-size: 12px; color: var(--soft) }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 0 8px }
+.bad { color: var(--bad) } .note { color: var(--soft); font-size: 13px }
+progress { width: 100%; accent-color: var(--green) }
